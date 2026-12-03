@@ -5,7 +5,8 @@
 using namespace std;
 
 
-const int PIN = 5467; 
+// Classroom simulation only: this demo PIN is not real authentication.
+const int DEMO_PIN = 5467;
 const int MAXIMUM_ATTEMPTS = 5;   
 
 
@@ -63,7 +64,7 @@ bool authenticate(int &pinAttempts) {
         cout << "Enter your PIN: ";
         cin >> enteredPin;
 
-        if (enteredPin == PIN) {
+        if (enteredPin == DEMO_PIN) {
             cout << "Authentication successful!" << endl;
             return true;  
         } else {
